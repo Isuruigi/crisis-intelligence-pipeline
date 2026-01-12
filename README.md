@@ -246,6 +246,10 @@ This is a learning project. Feel free to fork and experiment with:
 
 ## 📧 Contact
 
+Contact me through:
+- **GitHub**: [github.com/isuruigi](https://github.com/isuruigi)
+- **LinkedIn**: [linkedin.com/in/isuruig](https://www.linkedin.com/in/isuruig)
+
 For questions about prompt engineering techniques demonstrated in this project, refer to the [Anthropic documentation](https://docs.anthropic.com).
 
 ---
